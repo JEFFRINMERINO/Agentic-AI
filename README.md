@@ -1,6 +1,4 @@
-# 🤖 Mini Agent AI
-
-## Project Description
+# 🤖 Mini Agent AI
 
 Mini Agent AI is a production-style AI assistant built from scratch using FastAPI, Streamlit, and Google's Gemini API.
 
